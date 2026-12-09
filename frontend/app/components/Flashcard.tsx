@@ -15,7 +15,6 @@ import {
   stopSpeech,
   type VoiceGender,
 } from "../../services/speechService";
-import { auth } from "../../initializeFirebase";
 import AIExplanation from "./AIExplanation";
 
 interface Flashcard {
