@@ -10,7 +10,10 @@ var builder = WebApplication.CreateBuilder(args);
 try
 {
     // 1. Load the credential from the file
-    var credential = GoogleCredential.FromFile("firebase-key.json");
+    var credential = GoogleCredential.FromFile(
+        Environment.GetEnvironmentVariable("FIREBASE_CREDENTIALS_PATH")
+    ?? "firebase-key.json"
+    );
 
     // 2. Manually extract the ProjectId from the credential
     // FIX 1: Made 'projectId' nullable (string?) to fix the warning
