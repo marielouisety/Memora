@@ -1,0 +1,8 @@
+bin/
+obj/
+.git/
+.vs/
+firebase-key.json
+**/firebase-key.json
+.env
+.env.*
